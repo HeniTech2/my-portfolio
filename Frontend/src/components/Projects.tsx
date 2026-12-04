@@ -17,21 +17,21 @@ const projects: Project[] = [
     name: 'Himra Health Science and Business College',
     desc: 'College management system with 7 role-based dashboards: admin, dean, department head, teacher, student, registrar and HR. Covers registration, course assignment, classrooms, attendance, a multi-level grade approval workflow, PDF certificates, announcements with photos and videos, reports, system health and activity logs.',
     tags: ['React', 'Vite', 'Express', 'PostgreSQL', 'JWT Auth'],
-    image: '/projects/himra.png',
+    image: '/projects/himra.jpg',
     demo: 'https://himara-college.onrender.com',
   },
   {
     name: 'Yuna – Online Fashion, Beauty & Home Store',
     desc: 'Full-stack online store with cart, coupons, reviews, wishlist and order tracking. Customers pay with Chapa, CBE bank transfer (approved by an admin) or cash on delivery. Includes an AI shopping assistant with voice input, an optional 3D product view and a 14-page admin panel.',
     tags: ['React', 'Vite', 'Tailwind CSS', 'Express', 'Prisma', 'PostgreSQL', 'Gemini API'],
-    image: '/projects/yuna.png',
+    image: '/projects/yuna.jpg',
     demo: 'https://e-commerce-web-app-nine-puce.vercel.app',
   },
   {
     name: 'Kidus Gebrael Hospital Management System',
     desc: 'Hospital management system for a medical clinic with role-based access for reception, doctors, pharmacy and admin. Covers patient registration, appointments, cashier desk, medical inventory and a public website with an admin content manager, in English and Amharic.',
     tags: ['React', 'Node.js', 'Express', 'MySQL', 'Tailwind CSS'],
-    image: '/projects/khms.png',
+    image: '/projects/khms.jpg',
     demo: 'https://khms-frontend.onrender.com',
   },
 ]
@@ -65,7 +65,7 @@ const Preview = ({ project }: { project: Project }) => {
       </div>
 
       {/* screenshot */}
-      <div className="relative aspect-[16/10] overflow-hidden">
+      <div className="relative aspect-[21/10] overflow-hidden">
         {showImage ? (
           <img
             src={project.image}
