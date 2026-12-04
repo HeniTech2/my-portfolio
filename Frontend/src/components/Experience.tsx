@@ -19,7 +19,7 @@ const journey = [
     period: 'Ongoing',
     points: [
       'Built the Kidus Gebrael Hospital Management System with role-based access, patient registration, appointments, medical inventory and English/Amharic support.',
-      'Built Marqato, an Ethiopian handmade goods marketplace with online payments, bank-transfer approval, reviews and coupons, deployed live.',
+      'Built Yuna, a full-stack online fashion store for Ethiopia with Chapa payments, bank-transfer approval, 3D product view, order tracking and an admin panel, deployed live.',
       'Building a College Management System with 24 modules for admin, teacher and student roles.',
       'Learning React Native to bring the hospital system to mobile.',
     ],

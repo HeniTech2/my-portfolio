@@ -18,10 +18,11 @@ const projects: Project[] = [
     demo: 'https://khms-frontend.onrender.com',
   },
   {
-    name: 'Marqato – Ethiopian Handmade Goods Marketplace',
-    desc: 'Full‑stack e‑commerce marketplace with product, cart and order management, online payments (Chapa), manual bank‑transfer checkout with admin approval, reviews, coupons and English/Amharic support.',
-    tags: ['React', 'Express', 'Prisma', 'PostgreSQL'],
+    name: 'Yuna – Fashion & Lifestyle Store for Ethiopia',
+    desc: 'Full‑stack online store with product filters, cart, coupons and a 3‑step checkout (Chapa, CBE bank transfer with admin approval, cash on delivery). Includes a delivery pin on a map, order tracking, 3D product view, an AI shopping assistant and a full admin panel for products, orders, payments, analytics and page customizing.',
+    tags: ['React', 'Vite', 'Tailwind CSS', 'Express', 'Prisma', 'PostgreSQL'],
     demo: 'https://e-commerce-web-app-nine-puce.vercel.app',
+    // github: 'https://github.com/YOUR-NAME/YOUR-REPO',  // <- add your repo link here to show a GitHub button
   },
   {
     name: 'College Management System',
