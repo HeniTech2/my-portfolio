@@ -18,10 +18,10 @@ const journey = [
     company: 'Self-directed',
     period: 'Ongoing',
     points: [
-      'Built the Kidus Gebrael Hospital Management System with role-based access, patient registration, appointments, medical inventory and English/Amharic support.',
-      'Built Yuna, a full-stack online fashion store for Ethiopia with Chapa payments, bank-transfer approval, 3D product view, order tracking and an admin panel, deployed live.',
-      'Building a College Management System with 24 modules for admin, teacher and student roles.',
-      'Learning React Native to bring the hospital system to mobile.',
+      'Built Yuna, an Ethiopian online marketplace with Chapa and CBE bank-transfer payments, coupons, reviews, an AI shopping assistant and a 14-page admin panel, deployed live.',
+      'Built the Himra College Management System with 7 role-based dashboards, a multi-level grade approval workflow and PDF certificates, and migrated its database from MySQL to PostgreSQL.',
+      'Built the Kidus Gebrael Hospital Management System with role-based access, patient registration, appointments, cashier desk and medical inventory in English and Amharic.',
+      'Building the KHMS mobile app in React Native on top of the hospital backend.',
     ],
   },
   {

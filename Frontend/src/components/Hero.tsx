@@ -42,8 +42,8 @@ const Hero = () => {
           </div>
 
           <p className="text-gray-400 text-base leading-relaxed max-w-xl">
-            Passionate about building scalable web applications and creating seamless user experiences.
-            Focused on clean, efficient code and modern technologies.
+            Software Engineering student at Injibara University. I build complete full-stack systems for
+            real Ethiopian organizations: a hospital, a college and an online marketplace.
           </p>
 
           <div className="flex flex-wrap gap-4 pt-4">
