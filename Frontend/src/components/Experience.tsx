@@ -18,8 +18,8 @@ const journey = [
     company: 'Self-directed',
     period: 'Ongoing',
     points: [
-      'Built Yuna, an Ethiopian online marketplace with Chapa and CBE bank-transfer payments, coupons, reviews, an AI shopping assistant and a 14-page admin panel, deployed live.',
-      'Built the Himra College Management System with 7 role-based dashboards, a multi-level grade approval workflow and PDF certificates, and migrated its database from MySQL to PostgreSQL.',
+      'Built the Himra Health Science and Business College management system with 7 role-based dashboards, a multi-level grade approval workflow and PDF certificates.',
+      'Built Yuna, an online fashion, beauty and home store with Chapa, CBE bank-transfer and cash-on-delivery checkout, coupons, reviews, an AI shopping assistant and a 14-page admin panel, deployed live.',
       'Built the Kidus Gebrael Hospital Management System with role-based access, patient registration, appointments, cashier desk and medical inventory in English and Amharic.',
       'Building the KHMS mobile app in React Native on top of the hospital backend.',
     ],

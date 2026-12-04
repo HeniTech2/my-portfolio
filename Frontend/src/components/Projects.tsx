@@ -12,39 +12,22 @@ interface Project {
 
 const projects: Project[] = [
   {
-    name: 'Kidus Gebrael Hospital Management System',
-    desc: 'Hospital management system for a medical clinic with role-based access for reception, doctors, pharmacy and admin. Covers patient registration, appointments, medical inventory and a public website with an admin content manager, in English and Amharic.',
-    tags: ['React', 'Node.js', 'Express', 'MySQL', 'Tailwind CSS'],
-    demo: 'https://khms-frontend.onrender.com',
-  },
-  {
-    name: 'KHMS Mobile App',
-    desc: 'React Native (Expo) mobile app for the hospital system, using the same Node/Express backend.',
-    tags: ['React Native', 'Expo', 'TypeScript'],
-    inProgress: true,
-  },
-  {
-    name: 'Marqato – Ethiopian Handmade Goods Marketplace',
-    desc: 'Full‑stack e‑commerce marketplace with product, cart and order management, online payments (Chapa), manual bank‑transfer checkout with admin approval, reviews, coupons, an admin panel, an AI shopping assistant with voice input, and English/Amharic support.',
-    tags: ['React', 'Express', 'Prisma', 'PostgreSQL', 'Gemini API'],
-    demo: 'https://e-commerce-web-app-nine-puce.vercel.app',
-  },
-  {
-    name: 'Himra College Management System (IHBC)',
-    desc: 'College management system for Himra Health Science and Business College with portals for admin, dean, department head, teacher, student, registrar and HR. Covers courses and course assignment, classrooms, attendance, grades and academic results, announcements with photos and videos, reports, system health and activity logs.',
-    tags: ['React', 'Vite', 'Express', 'PostgreSQL'],
-  },
-  {
-    name: 'College Management System',
-    desc: 'Full‑stack college management system with 24 modules for admin, teacher and student roles, built on a config‑driven frontend and a generic CRUD API.',
-    tags: ['React', 'Vite', 'Tailwind CSS', 'Express', 'Prisma', 'PostgreSQL'],
+    name: 'Himra Health Science and Business College',
+    desc: 'College management system with 7 role-based dashboards: admin, dean, department head, teacher, student, registrar and HR. Covers registration, course assignment, classrooms, attendance, a multi-level grade approval workflow, PDF certificates, announcements with photos and videos, reports, system health and activity logs.',
+    tags: ['React', 'Vite', 'Express', 'PostgreSQL', 'JWT Auth'],
     demo: 'https://himara-college.onrender.com',
   },
   {
-    name: 'TaskFlow – Mobile Task App',
-    desc: 'Mobile task app built while learning React Native, with an Express and TypeScript backend.',
-    tags: ['React Native', 'Expo', 'Express', 'TypeScript'],
-    inProgress: true,
+    name: 'Yuna – Online Fashion, Beauty & Home Store',
+    desc: 'Full-stack online store with cart, coupons, reviews, wishlist and order tracking. Customers pay with Chapa, CBE bank transfer (approved by an admin) or cash on delivery. Includes an AI shopping assistant with voice input, an optional 3D product view and a 14-page admin panel.',
+    tags: ['React', 'Vite', 'Tailwind CSS', 'Express', 'Prisma', 'PostgreSQL', 'Gemini API'],
+    demo: 'https://e-commerce-web-app-nine-puce.vercel.app',
+  },
+  {
+    name: 'Kidus Gebrael Hospital Management System',
+    desc: 'Hospital management system for a medical clinic with role-based access for reception, doctors, pharmacy and admin. Covers patient registration, appointments, cashier desk, medical inventory and a public website with an admin content manager, in English and Amharic.',
+    tags: ['React', 'Node.js', 'Express', 'MySQL', 'Tailwind CSS'],
+    demo: 'https://khms-frontend.onrender.com',
   },
 ]
 
