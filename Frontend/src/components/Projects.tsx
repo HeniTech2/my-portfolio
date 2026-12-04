@@ -4,7 +4,6 @@ import Section, { Reveal } from './Section'
 interface Project {
   name: string
   desc: string
-  highlights: string[]
   tags: string[]
   demo?: string   // live deployed site -> shows "Live Demo" button
   github?: string // source code -> shows "GitHub" button
@@ -13,51 +12,38 @@ interface Project {
 
 const projects: Project[] = [
   {
-    name: 'Yuna – Ethiopian E-Commerce Marketplace',
-    desc: 'Full-stack online store for fashion, beauty and home products in Ethiopia, with a complete admin panel to run the shop without touching code.',
-    highlights: [
-      'Three checkout options: Cash on Delivery, Chapa online payment, and CBE bank transfer with receipt upload and admin approve/reject.',
-      'Admin panel with 14 pages: products, orders, payments, customers, coupons, reviews, messages, blog, analytics, marketing and a site customizer.',
-      'AI shopping assistant "Selam" (Gemini) that answers in English or Amharic using live catalog and stock data.',
-      'Product reviews with moderation, wishlist, order tracking, 3D product viewer, delivery map pin, password reset by email.',
-    ],
-    tags: ['React', 'Vite', 'Tailwind CSS', 'Node.js', 'Express', 'Prisma', 'PostgreSQL', 'Cloudinary'],
-    demo: 'https://e-commerce-web-app-nine-puce.vercel.app',
-    github: 'https://github.com/HeniTech2/E-Commerce-Web-App',
-  },
-  {
-    name: 'Himra College Management System',
-    desc: 'Management portal for Himra Health Science and Business College covering registration, schedules, attendance, grades and certificates, with a separate dashboard for each of 7 roles.',
-    highlights: [
-      'Role-based dashboards for admin, registrar, HR, dean, department head, teacher and student.',
-      'Grade approval workflow that moves from teacher to department head, dean and registrar, with history and logs.',
-      'Course assignment, classroom and block/room allocation, attendance sessions, academic history and graduation records.',
-      'PDF certificate generation, reports, system logs and health monitoring, maintenance mode, and an announcements manager with photos and videos.',
-      'Migrated the database from MySQL to PostgreSQL.',
-    ],
-    tags: ['React', 'Vite', 'Node.js', 'Express', 'PostgreSQL', 'JWT', 'PDFKit'],
-    demo: 'https://himara-college.onrender.com',
-    github: 'https://github.com/HeniTech2/IHECS',
-  },
-  {
     name: 'Kidus Gebrael Hospital Management System',
-    desc: 'Hospital management system for Kidus Gebrael Hospital with role-based access for reception, doctors, pharmacy and admin, plus a public website with an admin content manager, in English and Amharic.',
-    highlights: [
-      'Patient registration, appointments, cashier desk, ID management and medical inventory.',
-      'Large role-permission model with 39 web pages and 241 backend endpoints.',
-      'Staff chat between roles (doctor, lab, nurse, midwifery, admin).',
-    ],
-    tags: ['React', 'Vite', 'Tailwind CSS', 'Node.js', 'Express', 'MySQL'],
+    desc: 'Hospital management system for a medical clinic with role-based access for reception, doctors, pharmacy and admin. Covers patient registration, appointments, medical inventory and a public website with an admin content manager, in English and Amharic.',
+    tags: ['React', 'Node.js', 'Express', 'MySQL', 'Tailwind CSS'],
     demo: 'https://khms-frontend.onrender.com',
   },
   {
     name: 'KHMS Mobile App',
-    desc: 'Mobile companion app for the Kidus Gebrael Hospital Management System. It signs in through the same backend and follows its roles and workflows, with English and Amharic.',
-    highlights: [
-      'Native screens built from the hospital UI kit, such as the doctor dashboard.',
-      'Uses the existing KHMS login and token API, so web and mobile share one backend.',
-    ],
-    tags: ['React Native', 'TypeScript', 'REST API'],
+    desc: 'React Native (Expo) mobile app for the hospital system, using the same Node/Express backend.',
+    tags: ['React Native', 'Expo', 'TypeScript'],
+    inProgress: true,
+  },
+  {
+    name: 'Marqato – Ethiopian Handmade Goods Marketplace',
+    desc: 'Full‑stack e‑commerce marketplace with product, cart and order management, online payments (Chapa), manual bank‑transfer checkout with admin approval, reviews, coupons, an admin panel, an AI shopping assistant with voice input, and English/Amharic support.',
+    tags: ['React', 'Express', 'Prisma', 'PostgreSQL', 'Gemini API'],
+    demo: 'https://e-commerce-web-app-nine-puce.vercel.app',
+  },
+  {
+    name: 'Himra College Management System (IHBC)',
+    desc: 'College management system for Himra Health Science and Business College with portals for admin, dean, department head, teacher, student, registrar and HR. Covers courses and course assignment, classrooms, attendance, grades and academic results, announcements with photos and videos, reports, system health and activity logs.',
+    tags: ['React', 'Vite', 'Express', 'PostgreSQL'],
+  },
+  {
+    name: 'College Management System',
+    desc: 'Full‑stack college management system with 24 modules for admin, teacher and student roles, built on a config‑driven frontend and a generic CRUD API.',
+    tags: ['React', 'Vite', 'Tailwind CSS', 'Express', 'Prisma', 'PostgreSQL'],
+    demo: 'https://himara-college.onrender.com',
+  },
+  {
+    name: 'TaskFlow – Mobile Task App',
+    desc: 'Mobile task app built while learning React Native, with an Express and TypeScript backend.',
+    tags: ['React Native', 'Expo', 'Express', 'TypeScript'],
     inProgress: true,
   },
 ]
@@ -70,7 +56,7 @@ const Projects = () => {
         <h2 className="text-4xl md:text-5xl font-bold text-white">My Projects</h2>
       </div>
 
-      <div className="grid md:grid-cols-2 gap-6 lg:gap-8">
+      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
         {projects.map((project, idx) => (
           <Reveal key={project.name} delay={idx * 0.08} className="h-full">
             <div className="flex flex-col h-full p-6 md:p-8 bg-white/5 backdrop-blur-sm rounded-3xl border border-white/20 hover:border-white/40 transition-colors">
@@ -91,15 +77,6 @@ const Projects = () => {
               </div>
 
               <p className="text-gray-300 mb-4">{project.desc}</p>
-
-              <ul className="space-y-2 mb-5">
-                {project.highlights.map((point) => (
-                  <li key={point} className="text-gray-400 text-sm flex items-start gap-2">
-                    <span className="text-purple-400 mt-0.5">•</span>
-                    <span>{point}</span>
-                  </li>
-                ))}
-              </ul>
 
               <div className="flex flex-wrap gap-2 mb-6">
                 {project.tags.map((tag) => (
